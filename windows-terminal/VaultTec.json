@@ -1,0 +1,28 @@
+{
+  "$schema": "https://aka.ms/terminal-profiles-schema",
+  "schemes": [
+    {
+      "name": "Vault-Tec Amber",
+      "background": "#10130D",
+      "foreground": "#B8D989",
+      "black": "#10130D",
+      "red": "#B85C45",
+      "green": "#9DBB70",
+      "yellow": "#F0B65A",
+      "blue": "#738C78",
+      "purple": "#A98B68",
+      "cyan": "#86A895",
+      "white": "#D7D7B8",
+      "brightBlack": "#53594B",
+      "brightRed": "#D87558",
+      "brightGreen": "#B8D989",
+      "brightYellow": "#FFD27A",
+      "brightBlue": "#91AA96",
+      "brightPurple": "#C3A47E",
+      "brightCyan": "#A8C9B1",
+      "brightWhite": "#F1F1D9",
+      "cursorColor": "#F0B65A",
+      "selectionBackground": "#3B4531"
+    }
+  ]
+}

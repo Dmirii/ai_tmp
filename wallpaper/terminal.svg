@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <radialGradient id="bg"><stop stop-color="#26301e"/><stop offset="1" stop-color="#0b0e0a"/></radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#9eb879" stroke-opacity=".055"/></pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg)"/><rect width="1920" height="1080" fill="url(#grid)"/>
+  <g opacity=".16" fill="none" stroke="#b8d989" stroke-width="2">
+    <circle cx="1480" cy="540" r="310"/><circle cx="1480" cy="540" r="250"/><circle cx="1480" cy="540" r="190"/>
+    <path d="M1480 190v700M1130 540h700M1232 292l496 496m0-496-496 496"/>
+    <path d="M1480 230l35 250 220 110-220 110-35 190-35-190-220-110 220-110z"/>
+  </g>
+  <g font-family="monospace" fill="#b8d989" filter="url(#glow)">
+    <text x="150" y="350" font-size="24" letter-spacing="5" opacity=".7">ROBCO INDUSTRIES (TM) TERMLINK</text>
+    <text x="150" y="450" font-size="70" font-weight="bold" letter-spacing="3">VAULT-TEC</text>
+    <text x="150" y="510" font-size="27" letter-spacing="8" fill="#f0b65a">PERSONAL SYSTEM</text>
+    <text x="150" y="610" font-size="21" opacity=".85">STATUS: OPERATIONAL</text>
+    <text x="150" y="650" font-size="21" opacity=".65">PLEASE STAND BY_</text>
+  </g>
+  <path d="M150 700h540" stroke="#b8d989" stroke-opacity=".45"/>
+  <text x="150" y="750" font-family="monospace" font-size="16" fill="#81966a" letter-spacing="3">A QUIET CORNER OF THE WASTELAND</text>
+  <g fill="#f0b65a" opacity=".7"><circle cx="1750" cy="180" r="3"/><circle cx="1160" cy="830" r="2"/><circle cx="1700" cy="850" r="2"/><circle cx="960" cy="240" r="2"/></g>
+</svg>
