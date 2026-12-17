@@ -4,7 +4,7 @@
 
 ## Состав
 
-- `wallpaper/terminal.svg` — обои рабочего стола.
+- `wallpaper/terminal.svg` — исходник обоев; `wallpaper/terminal-4k.png` — готовое изображение 3840×2160 для рабочего стола.
 - `wallpaper/desktop-preview.png` — концептуальный макет интерфейса.
 - `rainmeter/VaultTerminal/VaultTerminal.ini` — панель Rainmeter в стиле Pip-OS.
 - `windows-terminal/VaultTec.json` — цветовая схема Windows Terminal.
