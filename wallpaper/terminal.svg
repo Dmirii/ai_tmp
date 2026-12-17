@@ -11,14 +11,14 @@
 
   <!-- Minimal Pip-Boy-inspired identity, intentionally positioned away from the left icon column. -->
   <g font-family="monospace" fill="#a8ff91" filter="url(#glow)">
-    <text x="1120" y="340" font-size="22" letter-spacing="5" opacity=".76">PERSONAL TERMINAL // ONLINE</text>
+    <text x="1120" y="340" font-size="22" letter-spacing="5" opacity=".76">ROBCO INDUSTRIES (TM) TERMLINK</text>
     <text x="1110" y="455" font-size="104" font-weight="bold" letter-spacing="8">AIC</text>
     <text x="1120" y="510" font-size="26" letter-spacing="8" fill="#f0b65a">PERSONAL SYSTEM</text>
   </g>
 
   <!-- Number 48 gear emblem: no reticle, grid, or decorative cross-lines. -->
   <g transform="translate(1650 650)" fill="none" stroke="#72cf65" stroke-width="4" opacity=".72">
-    <path d="M-22-230H22L34-182Q58-175 78-163L119-189L150-158L124-117Q136-97 143-73L190-61V-17L143-5Q136 19 124 39L150 80L119 111L78 85Q58 97 34 104L22 151H-22L-34 104Q-58 97-78 85L-119 111L-150 80L-124 39Q-136 19-143-5L-190-17V-61L-143-73Q-136-97-124-117L-150-158L-119-189L-78-163Q-58-175-34-182Z"/>
+    <path d="M -63.53,-153.36 -28.83,-163.48 -35.60,-201.89 35.60,-201.89 28.83,-163.48 63.53,-153.36 63.53,-153.36 95.21,-135.98 117.58,-167.93 167.93,-117.58 135.98,-95.21 153.36,-63.53 153.36,-63.53 163.48,-28.83 201.89,-35.60 201.89,35.60 163.48,28.83 153.36,63.53 153.36,63.53 135.98,95.21 167.93,117.58 117.58,167.93 95.21,135.98 63.53,153.36 63.53,153.36 28.83,163.48 35.60,201.89 -35.60,201.89 -28.83,163.48 -63.53,153.36 -63.53,153.36 -95.21,135.98 -117.58,167.93 -167.93,117.58 -135.98,95.21 -153.36,63.53 -153.36,63.53 -163.48,28.83 -201.89,35.60 -201.89,-35.60 -163.48,-28.83 -153.36,-63.53 -153.36,-63.53 -135.98,-95.21 -167.93,-117.58 -117.58,-167.93 -95.21,-135.98 -63.53,-153.36 Z"/>
     <circle r="112"/>
   </g>
   <text x="1650" y="669" text-anchor="middle" font-family="monospace" font-size="62" font-weight="bold" fill="#a8ff91" opacity=".92">48</text>
