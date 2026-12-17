@@ -1,23 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
   <defs>
-    <radialGradient id="bg"><stop stop-color="#26301e"/><stop offset="1" stop-color="#0b0e0a"/></radialGradient>
-    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#9eb879" stroke-opacity=".055"/></pattern>
-    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <radialGradient id="bg" cx="68%" cy="48%" r="75%"><stop stop-color="#172218"/><stop offset="1" stop-color="#080d09"/></radialGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   </defs>
-  <rect width="1920" height="1080" fill="url(#bg)"/><rect width="1920" height="1080" fill="url(#grid)"/>
-  <g opacity=".16" fill="none" stroke="#b8d989" stroke-width="2">
-    <circle cx="1480" cy="540" r="310"/><circle cx="1480" cy="540" r="250"/><circle cx="1480" cy="540" r="190"/>
-    <path d="M1480 190v700M1130 540h700M1232 292l496 496m0-496-496 496"/>
-    <path d="M1460 220h40l12 54a190 190 0 0 1 42 18l47-29 28 28-29 47a190 190 0 0 1 18 42l54 12v40l-54 12a190 190 0 0 1-18 42l29 47-28 28-47-29a190 190 0 0 1-42 18l-12 54h-40l-12-54a190 190 0 0 1-42-18l-47 29-28-28 29-47a190 190 0 0 1-18-42l-54-12v-40l54-12a190 190 0 0 1 18-42l-29-47 28-28 47 29a190 190 0 0 1 42-18z"/><circle cx="1480" cy="540" r="78"/>
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+
+  <!-- Thin one-icon-row guides at the top and bottom; central field stays clear for desktop shortcuts. -->
+  <path d="M0 126H1920M0 954H1920" fill="none" stroke="#72cf65" stroke-width="2" opacity=".72"/>
+  <path d="M0 0H1920V126H0ZM0 954H1920V1080H0Z" fill="#72cf65" opacity=".025"/>
+
+  <!-- Minimal Pip-Boy-inspired identity, intentionally positioned away from the left icon column. -->
+  <g font-family="monospace" fill="#a8ff91" filter="url(#glow)">
+    <text x="1120" y="340" font-size="22" letter-spacing="5" opacity=".76">PERSONAL TERMINAL // ONLINE</text>
+    <text x="1110" y="455" font-size="104" font-weight="bold" letter-spacing="8">AIC</text>
+    <text x="1120" y="510" font-size="26" letter-spacing="8" fill="#f0b65a">PERSONAL SYSTEM</text>
   </g>
-  <g font-family="monospace" fill="#b8d989" filter="url(#glow)">
-    <text x="150" y="350" font-size="24" letter-spacing="5" opacity=".7">ROBCO INDUSTRIES (TM) TERMLINK</text>
-    <text x="150" y="450" font-size="70" font-weight="bold" letter-spacing="3">VAULT-TEC</text>
-    <text x="150" y="510" font-size="27" letter-spacing="8" fill="#f0b65a">PERSONAL SYSTEM</text>
-    <text x="150" y="610" font-size="21" opacity=".85">STATUS: OPERATIONAL</text>
-    <text x="150" y="650" font-size="21" opacity=".65">PLEASE STAND BY_</text>
+
+  <!-- Number 48 gear emblem: no reticle, grid, or decorative cross-lines. -->
+  <g transform="translate(1650 650)" fill="none" stroke="#72cf65" stroke-width="4" opacity=".72">
+    <path d="M-22-230H22L34-182Q58-175 78-163L119-189L150-158L124-117Q136-97 143-73L190-61V-17L143-5Q136 19 124 39L150 80L119 111L78 85Q58 97 34 104L22 151H-22L-34 104Q-58 97-78 85L-119 111L-150 80L-124 39Q-136 19-143-5L-190-17V-61L-143-73Q-136-97-124-117L-150-158L-119-189L-78-163Q-58-175-34-182Z"/>
+    <circle r="112"/>
   </g>
-  <path d="M150 700h540" stroke="#b8d989" stroke-opacity=".45"/>
-  <text x="150" y="750" font-family="monospace" font-size="16" fill="#81966a" letter-spacing="3">A QUIET CORNER OF THE WASTELAND</text>
-  <g fill="#f0b65a" opacity=".7"><circle cx="1750" cy="180" r="3"/><circle cx="1160" cy="830" r="2"/><circle cx="1700" cy="850" r="2"/><circle cx="960" cy="240" r="2"/></g>
+  <text x="1650" y="669" text-anchor="middle" font-family="monospace" font-size="62" font-weight="bold" fill="#a8ff91" opacity=".92">48</text>
 </svg>
