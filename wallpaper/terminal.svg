@@ -8,7 +8,7 @@
   <g opacity=".16" fill="none" stroke="#b8d989" stroke-width="2">
     <circle cx="1480" cy="540" r="310"/><circle cx="1480" cy="540" r="250"/><circle cx="1480" cy="540" r="190"/>
     <path d="M1480 190v700M1130 540h700M1232 292l496 496m0-496-496 496"/>
-    <path d="M1480 230l35 250 220 110-220 110-35 190-35-190-220-110 220-110z"/>
+    <path d="M1460 220h40l12 54a190 190 0 0 1 42 18l47-29 28 28-29 47a190 190 0 0 1 18 42l54 12v40l-54 12a190 190 0 0 1-18 42l29 47-28 28-47-29a190 190 0 0 1-42 18l-12 54h-40l-12-54a190 190 0 0 1-42-18l-47 29-28-28 29-47a190 190 0 0 1-18-42l-54-12v-40l54-12a190 190 0 0 1 18-42l-29-47 28-28 47 29a190 190 0 0 1 42-18z"/><circle cx="1480" cy="540" r="78"/>
   </g>
   <g font-family="monospace" fill="#b8d989" filter="url(#glow)">
     <text x="150" y="350" font-size="24" letter-spacing="5" opacity=".7">ROBCO INDUSTRIES (TM) TERMLINK</text>
