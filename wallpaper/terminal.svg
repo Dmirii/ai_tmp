@@ -1,23 +1,49 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
   <defs>
-    <radialGradient id="bg"><stop stop-color="#26301e"/><stop offset="1" stop-color="#0b0e0a"/></radialGradient>
-    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#9eb879" stroke-opacity=".055"/></pattern>
-    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <radialGradient id="screen" cx="68%" cy="48%" r="82%"><stop stop-color="#19251a"/><stop offset="1" stop-color="#070c08"/></radialGradient>
+    <pattern id="scan" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 7.5H8" stroke="#a8ff91" stroke-opacity=".025"/></pattern>
+    <filter id="phosphor"><feGaussianBlur stdDeviation="3.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   </defs>
-  <rect width="1920" height="1080" fill="url(#bg)"/><rect width="1920" height="1080" fill="url(#grid)"/>
-  <g opacity=".16" fill="none" stroke="#b8d989" stroke-width="2">
-    <circle cx="1480" cy="540" r="310"/><circle cx="1480" cy="540" r="250"/><circle cx="1480" cy="540" r="190"/>
-    <path d="M1480 190v700M1130 540h700M1232 292l496 496m0-496-496 496"/>
-    <path d="M1480 230l35 250 220 110-220 110-35 190-35-190-220-110 220-110z"/>
+  <rect width="1920" height="1080" fill="url(#screen)"/>
+  <rect width="1920" height="1080" fill="url(#scan)"/>
+
+  <!-- Framed shortcut bays: blank interiors are intentionally left clear for desktop icons. -->
+  <g fill="#09120b" fill-opacity=".88" stroke="#72cf65" stroke-width="2" stroke-opacity=".68">
+    <rect x="34" y="22" width="1852" height="118" rx="12"/>
+    <rect x="34" y="940" width="1852" height="118" rx="12"/>
   </g>
-  <g font-family="monospace" fill="#b8d989" filter="url(#glow)">
-    <text x="150" y="350" font-size="24" letter-spacing="5" opacity=".7">ROBCO INDUSTRIES (TM) TERMLINK</text>
-    <text x="150" y="450" font-size="70" font-weight="bold" letter-spacing="3">VAULT-TEC</text>
-    <text x="150" y="510" font-size="27" letter-spacing="8" fill="#f0b65a">PERSONAL SYSTEM</text>
-    <text x="150" y="610" font-size="21" opacity=".85">STATUS: OPERATIONAL</text>
-    <text x="150" y="650" font-size="21" opacity=".65">PLEASE STAND BY_</text>
+  <g fill="none" stroke="#315c34" stroke-width="1.5">
+    <path d="M52 63H1868M52 981H1868"/>
+    <path d="M52 36h24m-24 0v18M1868 36h-24m24 0v18M52 1044h24m-24 0v-18M1868 1044h-24m24 0v-18"/>
   </g>
-  <path d="M150 700h540" stroke="#b8d989" stroke-opacity=".45"/>
-  <text x="150" y="750" font-family="monospace" font-size="16" fill="#81966a" letter-spacing="3">A QUIET CORNER OF THE WASTELAND</text>
-  <g fill="#f0b65a" opacity=".7"><circle cx="1750" cy="180" r="3"/><circle cx="1160" cy="830" r="2"/><circle cx="1700" cy="850" r="2"/><circle cx="960" cy="240" r="2"/></g>
+  <g font-family="monospace" font-size="13" letter-spacing="3" fill="#72cf65" opacity=".78">
+    <text x="1580" y="51">DESKTOP // SHORTCUT BAY 01</text>
+    <text x="1580" y="969">DESKTOP // SHORTCUT BAY 02</text>
+  </g>
+
+  <!-- Pip-Boy / RobCo identity, kept to the right so desktop shortcuts remain unobstructed. -->
+  <g font-family="monospace" filter="url(#phosphor)">
+    <text x="1010" y="326" font-size="20" letter-spacing="4" fill="#8dbc75">ROBCO INDUSTRIES (TM) TERMLINK</text>
+    <text x="1000" y="444" font-size="104" font-weight="bold" letter-spacing="8" fill="#a8ff91">AIC</text>
+    <text x="1010" y="497" font-size="25" letter-spacing="7" fill="#f0b65a">PERSONAL SYSTEM</text>
+    <text x="1010" y="552" font-size="16" letter-spacing="3" fill="#72cf65">STATUS: ONLINE  //  BUILD 48</text>
+  </g>
+
+  <!-- Balanced gear seal with 48 centered in its hub. -->
+  <g transform="translate(1570 650)" fill="none" stroke="#72cf65" stroke-width="4" stroke-opacity=".84">
+    <path d="M-22-224H22L32-183Q54-177 73-166L108-190L140-158L116-123Q127-104 133-82L176-70V-26L133-14Q127 8 116 27L140 62L108 94L73 70Q54 81 32 87L22 130H-22L-32 87Q-54 81-73 70L-108 94L-140 62L-116 27Q-127 8-133-14L-176-26V-70L-133-82Q-127-104-116-123L-140-158L-108-190L-73-166Q-54-177-32-183Z"/>
+    <circle r="112" stroke-width="3"/>
+    <circle r="94" stroke="#315c34" stroke-width="1.5"/>
+  </g>
+  <text x="1570" y="672" text-anchor="middle" font-family="monospace" font-size="58" font-weight="bold" fill="#a8ff91" filter="url(#phosphor)">48</text>
+
+  <!-- Compact status legend, separate from the shortcut areas. -->
+  <g font-family="monospace" font-size="13" letter-spacing="2" fill="#8dbc75">
+    <text x="1010" y="724">CORE</text><text x="1155" y="724">SIGNAL</text><text x="1320" y="724">POWER</text>
+  </g>
+  <g>
+    <circle cx="1088" cy="719" r="6" fill="#a8ff91"/>
+    <circle cx="1258" cy="719" r="6" fill="#f0b65a"/>
+    <circle cx="1400" cy="719" r="6" fill="#a8ff91"/>
+  </g>
 </svg>

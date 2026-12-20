@@ -4,8 +4,9 @@
 
 ## Состав
 
-- `wallpaper/terminal.svg` — авторские обои (SVG можно открыть в браузере; для рабочего стола удобнее экспортировать в PNG).
+- `wallpaper/terminal.svg` — исходник обновлённых обоев; `wallpaper/terminal-4k.png` — готовая версия 3840×2160 с рамками под ярлыки.
 - `rainmeter/VaultTerminal/VaultTerminal.ini` — виджет-панель для бесплатного Rainmeter.
+- `rainmeter/AICStatus/AICStatus.ini` — прозрачный Rainmeter-индикатор AIC с мигающим LED.
 - `windows-terminal/VaultTec.json` — фрагмент цветовой схемы Windows Terminal.
 - `icons/` — исходники простых иконок в SVG.
 - `docs/SETUP_RU.md` — установка и настройка рабочего стола, меню «Пуск» и значков.
@@ -15,7 +16,7 @@
 1. Установите Rainmeter и Windows Terminal из Microsoft Store или официальных источников.
 2. Скопируйте папку `rainmeter/VaultTerminal` в `%USERPROFILE%\Documents\Rainmeter\Skins\` и загрузите `VaultTerminal.ini` через Rainmeter → Manage.
 3. Скопируйте `windows-terminal/VaultTec.json` в `%LOCALAPPDATA%\Microsoft\Windows Terminal\Fragments\VaultTec\` (создайте папки, если их нет), полностью закройте и снова откройте Windows Terminal. Затем выберите схему `Vault-Tec Amber` в настройках профиля.
-4. Откройте `wallpaper/terminal.svg` в Edge, сохраните как PNG (или экспортируйте любым редактором SVG) и назначьте изображением рабочего стола.
-5. Выполните остальные шаги из `docs/SETUP_RU.md` для меню «Пуск» и иконок.
+4. Назначьте `wallpaper/terminal-4k.png` фоном через **Параметры → Персонализация → Фон**.
+5. Для мигающего индикатора AIC загрузите в Rainmeter `AICStatus/AICStatus.ini`; подробности по остальным настройкам — в `docs/SETUP_RU.md`.
 
 Все изменения обратимы вручную. Набор не заменяет системные файлы и не требует прав администратора.
